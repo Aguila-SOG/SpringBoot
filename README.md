@@ -1,3 +1,3 @@
 # SpringBoot
 
-## Tonto Quien lo lea
+## Tonto quien lo lea
